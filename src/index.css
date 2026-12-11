@@ -9,3 +9,7 @@ main { padding: 1.5rem; }
 .hero h1 { color: #000; font-size: clamp(3rem, 9vw, 6rem); margin: 0; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 2rem; align-content: start; }
 .card { background: #d9d9d9; color: #4d3c2c; border-radius: 12px; padding: 1rem; text-align: center; }
+.shop { display: grid; grid-template-columns: 220px 1fr; min-height: calc(100vh - 80px); }
+aside { background: #9a826f; padding: 1.5rem; color: #1f160f; }
+aside label { display: block; margin-top: 1rem; }
+aside input[type="search"] { width: 100%; padding: .7rem; border-radius: 20px; border: 0; }
