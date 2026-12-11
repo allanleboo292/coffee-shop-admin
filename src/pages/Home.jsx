@@ -13,7 +13,7 @@ function Home() {
 
     if (!store) return <main className = "hero">{error || "Loading..."}</main>
 
-    reurn (
+    return (
         <main className = "hero">
             <h1>{store.name}</h1>
             <p>{store.description}</p>
