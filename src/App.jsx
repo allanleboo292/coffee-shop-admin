@@ -17,6 +17,7 @@ function App() {
         <Route path="*" element={<main>Page not found.</main>} />
         <Route path="/shop" element={<Shop />} />
         <Route path="/shop/:id" element={<ProductDetail />} />
+        <Route path="/admin" element={<AdminPortal />} />
       </Routes>
     </>
   );
