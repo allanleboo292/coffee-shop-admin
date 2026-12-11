@@ -1,16 +1,23 @@
-# React + Vite
+A React single-page app for managing a coffee store's products.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Setup
+    npm install
+    npm run server   # terminal 1: mock API on port 3001
+    npm run dev      # terminal 2: the app
+    npm test
 
-Currently, two official plugins are available:
+## Features
+- Home page and product pages
+- Search and origin filters
+- Add, edit and delete products
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Component tree
+    App
+    └── ProductsProvider (useProducts)
+        ├── nav
+        └── Routes
+            ├── Home
+            ├── Shop → ProductCard
+            ├── ProductDetail → ProductCard
+            ├── AdminPortal → ProductForm
+            └── EditProduct → ProductForm
