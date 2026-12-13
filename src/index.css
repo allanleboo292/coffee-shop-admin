@@ -9,8 +9,6 @@ nav a { color: #fff; text-decoration: none; border-bottom: 3px solid transparent
 nav a:hover, nav a.active { border-color: var(--caramel); }
 
 main { padding: 2rem; }
-.hero { min-height: calc(100vh - 70px); padding-top: 18vh; text-align: center; color: #fff; background: linear-gradient(160deg, var(--roast), var(--espresso)); }
-.hero h1 { font-size: clamp(3rem, 9vw, 6rem); margin: 0; color: var(--caramel); }
 
 .shop { display: grid; grid-template-columns: 230px 1fr; min-height: calc(100vh - 70px); }
 aside { padding: 1.5rem; background: #fff; border-right: 1px solid var(--line); }
@@ -20,15 +18,34 @@ aside label { display: flex; gap: .5rem; margin-top: 1rem; }
 .card h2 { margin-top: 0; }
 .card p:last-child { font-size: 1.3rem; font-weight: 700; color: var(--roast); margin-bottom: 0; }
 
-.panel { max-width: 460px; margin: 2rem auto; display: grid; gap: 1rem; justify-items: center; background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 8px 28px #2e1c121a; }
+.panel { max-width: 460px; margin: 2rem auto; padding: 2rem; display: grid; gap: 1rem; justify-items: center; background: #fff; border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 8px 28px #2e1c121a; }
 .panel > div, .panel > article { width: 100%; }
 input:not([type="checkbox"]) { width: 100%; padding: .7rem; border: 1px solid #bda98f; border-radius: 8px; font: inherit; }
 input:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid var(--caramel); outline-offset: 2px; }
 button { background: var(--roast); color: #fff; border: 0; border-radius: 8px; padding: .7rem 1.6rem; font: inherit; cursor: pointer; }
 small { display: block; color: #a12a20; }
 
+.split-hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2rem; align-items: center; max-width: 1100px; margin: 0 auto; padding: 4rem 1.5rem; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; color: var(--roast); font-weight: 700; margin: 0; }
+.split-hero h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); margin: .3rem 0; }
+.lead { font-size: 1.2rem; max-width: 32rem; }
+.cta { display: inline-block; margin-top: 1rem; padding: .8rem 2rem; background: var(--roast); color: #fff; border-radius: 8px; font-weight: 700; text-decoration: none; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 0; padding: 1.5rem; background: var(--espresso); color: #fff; border-radius: 16px; text-align: center; }
+.stats dt { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; opacity: .8; }
+.stats dd { margin: .3rem 0 0; font-family: Georgia, serif; font-size: 2rem; color: var(--caramel); }
+.section { max-width: 1100px; margin: 0 auto; padding: 1.5rem; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; }
+.tile { display: flex; flex-direction: column; padding: 1.25rem; background: #fff; border: 1px solid var(--line); border-left: 6px solid var(--caramel); border-radius: 10px; text-decoration: none; color: var(--espresso); }
+.tile span { color: #6f5a48; }
+.rows { list-style: none; padding: 0; margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.rows li { display: grid; grid-template-columns: 2fr 1fr auto; gap: 1rem; padding: 1rem 1.25rem; border-bottom: 1px solid var(--line); }
+.rows li:last-child { border-bottom: 0; }
+.rows b { color: var(--roast); }
+.contact { margin-top: 2rem; padding: 2rem; text-align: center; color: #fff; background: var(--espresso); }
+
 @media (max-width: 640px) {
   .shop { grid-template-columns: 1fr; }
   aside { border-right: 0; border-bottom: 1px solid var(--line); }
   main { padding: 1rem; }
+  .split-hero { grid-template-columns: 1fr; padding: 2.5rem 1.5rem; }
 }
