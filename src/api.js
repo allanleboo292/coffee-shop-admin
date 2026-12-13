@@ -1,4 +1,4 @@
-const Base = " http://localhost:3001";
+const Base = "http://localhost:3001";
 
 export async function request(path, method = "Get", body){
     const res = await fetch (Base + path ,{

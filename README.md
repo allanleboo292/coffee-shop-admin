@@ -21,3 +21,6 @@ A React single-page app for managing a coffee store's products.
             ├── ProductDetail → ProductCard
             ├── AdminPortal → ProductForm
             └── EditProduct → ProductForm
+## Login Demo Credential
+username : admin
+password : coffee123

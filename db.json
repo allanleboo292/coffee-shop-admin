@@ -1,6 +1,6 @@
 {
   "store_info": [
-    { "id": "1", "name": "Coffee R Us", "description": "The go to store for your coffee needs", "phone_number": "555-5555" }
+    { "id": "1", "name": "Coffee R Us", "description": "Then go to store for your coffee needs", "phone_number": "555-5555" }
   ],
   "coffee": [
     { "id": "1", "name": "Vanilla Bean", "description": "Medium roast, nutty flavor", "origin": "Colombia", "price": 10 },
