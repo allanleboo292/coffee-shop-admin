@@ -3,13 +3,10 @@
 body { margin: 0; background: var(--cream); color: var(--espresso); font-family: system-ui, sans-serif; line-height: 1.5; }
 h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
 a { color: var(--roast); }
-
 nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 5%; background: var(--espresso); }
 nav a { color: #fff; text-decoration: none; border-bottom: 3px solid transparent; }
 nav a:hover, nav a.active { border-color: var(--caramel); }
-
 main { padding: 2rem; }
-
 .shop { display: grid; grid-template-columns: 230px 1fr; min-height: calc(100vh - 70px); }
 aside { padding: 1.5rem; background: #fff; border-right: 1px solid var(--line); }
 aside label { display: flex; gap: .5rem; margin-top: 1rem; }

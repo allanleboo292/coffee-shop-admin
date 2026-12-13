@@ -10,8 +10,6 @@ export default function ProductForm({ initial = EMPTY, submitLabel, onSubmit }) 
   const [errors, setErrors] = useState({});
 
   useEffect(() => firstInput.current.focus(), []);
-
-  // Validate first, then send trimmed values with price as a number.
   async function handleSubmit(e) {
     e.preventDefault();
     const found = {};

@@ -8,7 +8,8 @@ export default function Shop() {
   const [selected, setSelected] = useState([]);
 
   const origins = [...new Set(products.map((p) => p.origin))];
-  // Calculated on each render, so it stays in step with products.
+  
+  // Calculated on each render, so it stays in step with products
   const visible = products.filter(
     (p) =>
       p.name.toLowerCase().includes(query.trim().toLowerCase()) &&
