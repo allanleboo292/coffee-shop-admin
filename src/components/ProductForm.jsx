@@ -29,23 +29,23 @@ export default function ProductForm({ initial = EMPTY, submitLabel, onSubmit }) 
         origin: values.origin.trim(),
         price: Number(values.price),
       });
-    } catch {
+    } catch (err) {
+      console.error("Save failed:", err);
       setErrors({ form: "Could not save. Check the server and try again." });
-    }
-  }
+    }}
 
-  return (
-    <form className="panel" onSubmit={handleSubmit} noValidate>
-      {FIELDS.map(([key, label], i) => (
-        <div key={key}>
-          <label htmlFor={id + key}>{label}</label>
-          <input id={id + key} ref={i === 0 ? firstInput : null} value={values[key]}
-            onChange={(e) => setValues({ ...values, [key]: e.target.value })} />
-          {errors[key] && <small role="alert">{errors[key]}</small>}
-        </div>
-      ))}
-      <button type="submit">{submitLabel}</button>
-      {errors.form && <small role="alert">{errors.form}</small>}
-    </form>
-  );
-}
+    return (
+      <form className="panel" onSubmit={handleSubmit} noValidate>
+        {FIELDS.map(([key, label], i) => (
+          <div key={key}>
+            <label htmlFor={id + key}>{label}</label>
+            <input id={id + key} ref={i === 0 ? firstInput : null} value={values[key]}
+              onChange={(e) => setValues({ ...values, [key]: e.target.value })} />
+            {errors[key] && <small role="alert">{errors[key]}</small>}
+          </div>
+        ))}
+        <button type="submit">{submitLabel}</button>
+        {errors.form && <small role="alert">{errors.form}</small>}
+      </form>
+    );
+  }

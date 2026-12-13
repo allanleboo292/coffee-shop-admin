@@ -24,3 +24,4 @@ A React single-page app for managing a coffee store's products.
 ## Login Demo Credential
 username : admin
 password : coffee123
+- Added also logout
